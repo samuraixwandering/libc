@@ -2719,6 +2719,99 @@ pub const IP_BOUND_IF: c_int = 25;
 pub const IP_PKTINFO: c_int = 26;
 pub const IP_RECVTOS: c_int = 27;
 pub const IP_DONTFRAG: c_int = 28;
+
+// Protocol numbers, from `netinet/in.h`.
+pub const IPPROTO_IPV4: c_int = 4;
+
+// Port ranges, from `netinet/in.h`.
+pub const IPPORT_RESERVED: c_int = 1024;
+pub const IPPORT_USERRESERVED: c_int = 5000;
+pub const IPPORT_HIFIRSTAUTO: c_int = 49152;
+pub const IPPORT_HILASTAUTO: c_int = 65535;
+pub const IPPORT_RESERVEDSTART: c_int = 600;
+
+// IPv4 address classification, from `netinet/in.h`.
+pub const IN_CLASSA_NET: u32 = 0xff000000;
+pub const IN_CLASSA_NSHIFT: usize = 24;
+pub const IN_CLASSA_HOST: u32 = 0x00ffffff;
+pub const IN_CLASSA_MAX: u32 = 128;
+pub const IN_CLASSB_NET: u32 = 0xffff0000;
+pub const IN_CLASSB_NSHIFT: usize = 16;
+pub const IN_CLASSB_HOST: u32 = 0x0000ffff;
+pub const IN_CLASSB_MAX: u32 = 65536;
+pub const IN_CLASSC_NET: u32 = 0xffffff00;
+pub const IN_CLASSC_NSHIFT: usize = 8;
+pub const IN_CLASSC_HOST: u32 = 0x000000ff;
+pub const IN_CLASSD_NET: u32 = 0xf0000000;
+pub const IN_CLASSD_NSHIFT: usize = 28;
+pub const IN_CLASSD_HOST: u32 = 0x0fffffff;
+pub const IN_LOOPBACKNET: u32 = 127;
+
+// Address string length, from `netinet/in.h`.
+pub const INET_ADDRSTRLEN: usize = 16;
+
+// IP socket options, from `netinet/in.h`.
+pub const IP_OPTIONS: c_int = 1;
+pub const IP_RECVOPTS: c_int = 5;
+pub const IP_RECVRETOPTS: c_int = 6;
+pub const IP_RETOPTS: c_int = 8;
+pub const IP_MULTICAST_VIF: c_int = 14;
+pub const IP_RSVP_ON: c_int = 15;
+pub const IP_RSVP_OFF: c_int = 16;
+pub const IP_RSVP_VIF_ON: c_int = 17;
+pub const IP_RSVP_VIF_OFF: c_int = 18;
+pub const IP_PORTRANGE: c_int = 19;
+pub const IP_IPSEC_POLICY: c_int = 21;
+pub const IP_FAITH: c_int = 22;
+pub const IP_STRIPHDR: c_int = 23;
+pub const IP_RECVPKTINFO: c_int = 26;
+pub const IP_NAT__XXX: c_int = 55;
+pub const IP_TRAFFIC_MGT_BACKGROUND: c_int = 65;
+pub const IP_MULTICAST_IFINDEX: c_int = 66;
+pub const IP_MSFILTER: c_int = 74;
+
+// ipfw and dummynet control, from `netinet/in.h`.
+pub const IP_FW_ADD: c_int = 40;
+pub const IP_FW_DEL: c_int = 41;
+pub const IP_FW_FLUSH: c_int = 42;
+pub const IP_FW_ZERO: c_int = 43;
+pub const IP_FW_GET: c_int = 44;
+pub const IP_FW_RESETLOG: c_int = 45;
+pub const IP_OLD_FW_ADD: c_int = 50;
+pub const IP_OLD_FW_DEL: c_int = 51;
+pub const IP_OLD_FW_FLUSH: c_int = 52;
+pub const IP_OLD_FW_ZERO: c_int = 53;
+pub const IP_OLD_FW_GET: c_int = 54;
+pub const IP_OLD_FW_RESETLOG: c_int = 56;
+pub const IP_DUMMYNET_CONFIGURE: c_int = 60;
+pub const IP_DUMMYNET_DEL: c_int = 61;
+pub const IP_DUMMYNET_FLUSH: c_int = 62;
+pub const IP_DUMMYNET_GET: c_int = 64;
+
+// Multicast source filtering, from `netinet/in.h`.
+pub const MCAST_JOIN_GROUP: c_int = 80;
+pub const MCAST_LEAVE_GROUP: c_int = 81;
+pub const MCAST_JOIN_SOURCE_GROUP: c_int = 82;
+pub const MCAST_LEAVE_SOURCE_GROUP: c_int = 83;
+pub const MCAST_BLOCK_SOURCE: c_int = 84;
+pub const MCAST_UNBLOCK_SOURCE: c_int = 85;
+pub const MCAST_UNDEFINED: c_int = 0;
+pub const MCAST_INCLUDE: c_int = 1;
+pub const MCAST_EXCLUDE: c_int = 2;
+
+// Multicast defaults and limits, from `netinet/in.h`.
+pub const IP_DEFAULT_MULTICAST_TTL: c_int = 1;
+pub const IP_DEFAULT_MULTICAST_LOOP: c_int = 1;
+pub const IP_MIN_MEMBERSHIPS: c_int = 31;
+pub const IP_MAX_MEMBERSHIPS: c_int = 4095;
+pub const IP_MAX_GROUP_SRC_FILTER: c_int = 512;
+pub const IP_MAX_SOCK_SRC_FILTER: c_int = 128;
+pub const IP_MAX_SOCK_MUTE_FILTER: c_int = 128;
+
+// Local port range selection, from `netinet/in.h`.
+pub const IP_PORTRANGE_DEFAULT: c_int = 0;
+pub const IP_PORTRANGE_HIGH: c_int = 1;
+pub const IP_PORTRANGE_LOW: c_int = 2;
 pub const IPV6_JOIN_GROUP: c_int = 12;
 pub const IPV6_LEAVE_GROUP: c_int = 13;
 pub const IPV6_CHECKSUM: c_int = 26;
